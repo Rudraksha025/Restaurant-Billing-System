@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+resbill_env/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.sqlite*
+*.db
+*.key
+certs/*.pem

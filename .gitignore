@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+resbill_env/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+/env
+
+# Certificates and private keys
+*.pem
+*.key
+*.p12
+
+# Node.js
+node_modules/
+dist/
+build/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Backups
+backend-backup/
+resbill-backup-*/
+basil-backup-*/
+
+# OS
+.DS_Store
+Thumbs.db
