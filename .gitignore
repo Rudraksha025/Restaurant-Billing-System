@@ -6,6 +6,7 @@ __pycache__/
 .ruff_cache/
 resbill_env/
 venv/
+Git_workflow.md
 
 # Environment variables
 .env

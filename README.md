@@ -114,3 +114,18 @@ Set the frontend build variable `VITE_API_BASE_URL` to the public HTTPS backend 
 The shared account uses static backend environment credentials. The login endpoint validates them and protected requests use HTTP Basic. The browser keeps credentials in memory and requires another sign-in after refresh. Use HTTPS outside localhost. Anyone with the demo account can edit the shared data.
 
 Keep credentials, local environment files and database connection details out of Git. Share evaluator credentials separately. This proof of concept has no per-user roles, real payment gateway or production tax compliance controls.
+
+
+Please find the application links and demo login credentials below:
+
+Application URL:  https://basil-pos-frontend.onrender.com/
+
+Login URL:  https://basil-pos-frontend.onrender.com/
+
+Email: admin@restaurant.demo
+
+Password: admin123
+
+GitHub Repository: https://github.com/Rudraksha025/Restaurant-Billing-System
+
+Backend API Documentation: https://basil-pos-backend.onrender.com/docs
