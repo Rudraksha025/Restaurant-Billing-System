@@ -8,6 +8,7 @@ def categories(db):
     return [row(c) for c in db.scalars(select(Category).order_by(Category.name))]
 
 
+
 def items(db, category_id, q, available_only):
     stmt = select(MenuItem).join(Category)
     if category_id is not None:
